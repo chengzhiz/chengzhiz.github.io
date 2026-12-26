@@ -1,212 +1,319 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Chengzhi Zhang</title>
     <link rel="icon" href="assets/favicon.png" type="image/x-icon">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,400..600;1,400..600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="stylesheets/styles.css">
-    <link rel="stylesheet" href="stylesheets/pygment_trac.css">
-    <meta name="viewport" content="width=device-width">
-    <!--[if lt IE 9]>
-    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheets/site.css?v=2">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TG0MJBSYBW"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-TG0MJBSYBW');
+    </script>
   </head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TG0MJBSYBW"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-TG0MJBSYBW');
-</script>
   <body>
-    <div class="wrapper">
-      <header>
-        <div class="profile-wrap">
-          <img class="profile" src="assets/film.png" alt="Film photo of Chengzhi Zhang on a beach in Honolulu">
-          <span class="profile-caption">photo taken by Xinye in Honolulu, Oʻahu island</span>
+    <header class="site-header">
+      <a href="#about" class="logo">Chengzhi Zhang</a>
+      <nav class="tabs">
+        <a href="#about" class="tab">About</a>
+        <a href="#publications" class="tab">Publications</a>
+        <a href="#service" class="tab">Service</a>
+      </nav>
+      <nav class="links">
+        <a href="https://scholar.google.com/citations?user=TzawNfMAAAAJ&hl=en">Scholar</a>
+        <a href="https://www.linkedin.com/in/chengzhi-zhang-976007220">LinkedIn</a>
+        <a href="assets/Chengzhi_CV_main.pdf">CV</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="panel" id="about">
+        <h1 class="page-title">About</h1>
+
+        <div class="about-grid">
+          <aside class="about-side">
+            <figure class="profile">
+              <img src="assets/film.png" alt="Film photo of Chengzhi Zhang on a beach in Honolulu">
+              <figcaption class="mono">Photo by Xinye, Honolulu, Oʻahu</figcaption>
+            </figure>
+            <dl class="facts">
+              <dt>Role</dt>
+              <dd>Digital Media Ph.D. student, Georgia Tech</dd>
+              <dt>Field</dt>
+              <dd>HCI researcher</dd>
+              <dt>Email</dt>
+              <dd>czhang694 at gatech dot edu</dd>
+            </dl>
+          </aside>
+
+          <div class="about-main">
+            <p class="notice">Actively seeking a UX Research and Research Scientist internship for Spring/Summer/Fall 2027.
+              I'd appreciate your reaching out if you have any opportunities or would like to connect! 😉</p>
+
+            <p class="lede">Chengzhi ("chen-jeh") * Zhang 章程之 is an HCI researcher, originally from the picturesque city of <a href="https://en.wikipedia.org/wiki/Hangzhou">Hangzhou</a> in China,
+              which proudly boasts three UNESCO World Heritage sites. But, due to a random walk, she is now a PhD student at Georgia Tech advised by Professor <a href="https://sites.google.com/view/magerko/home">Brian Magerko</a> at the
+              <a href="https://expressivemachinery.gatech.edu/">Expressive Machinery Lab</a>. Her work is supported by the <a href="https://constellations.gatech.edu/cict-collective-impact-creative-technology-program">Creative Impact Scholarship</a> and National Science Foundation.
+              Before PhD, she received M.S. in <a href="https://www.architecture.cmu.edu/computational-design">Computational Design</a> from Carnegie Mellon University,
+              and Bachelor's in Industrial Design from Hunan University, China.</p>
+
+            <p>In her freetime, she loves to study/work at local ☕️ cafes, listen to 🎧 <span class="hover-note">podcasts<span class="hover-note-tip">one of her favorites:
+              <a href="https://www.youtube.com/@8fenban/podcasts">8fenban</a></span></span>, learn <span class="hover-note">languages<span class="hover-note-tip">now learning 📚Japanese</span></span>,
+              take 🎞️ <a href="https://flic.kr/s/aHBqjCZDa8">film photos</a>, and play with 🐱 her (no doubt!) <a href="https://www.instagram.com/this.is.daidai/">fluffiest cat</a>.</p>
+
+            <h2 class="label">Research interests</h2>
+            <ol class="rows interests">
+              <li>Designing and developing interactive experiences that enhance public understanding of AI in informal learning environments, with a focus on generative AI systems like ChatGPT.</li>
+              <li>Investigating novel embodied and tangible ways of interacting and improvising with AI.</li>
+              <li>Exploring human-AI interaction for enhanced user experience, especially for professionals like UX designers and artists.</li>
+            </ol>
+
+            <p class="footnote">* If you want to best pronounce "zhi", please refer to this YouTube <a href="https://www.youtube.com/watch?v=mNvltGoR3XU&t=40s">link</a>.
+              However, the "zhi" sound is a voiceless retroflex affricate, a sound not typically found in English.</p>
+          </div>
         </div>
-      <p></p>
-        <h2>Chengzhi Zhang</h2> 
-        <p>Digital Media Ph.D. student | Georgia Tech <br> 
-          HCI researcher <br>
-          <code>czhang694 at gatech dot edu</code>
-        </p>
-        
-        <p class="view"> <a href="https://scholar.google.com/citations?user=TzawNfMAAAAJ&hl=en"> → Google Scholar </a>
-        <br>
-        <a href="https://www.linkedin.com/in/chengzhi-zhang-976007220"> → LinkedIn </a> <br>
-        <a href="assets/Chengzhi_CV_main.pdf"> → CV </a>
-        </p>
-        <!-- <ul>
-          <li><a href="https://github.com/orderedlist/minimal/zipball/master">Download <strong>ZIP File</strong></a></li>
-          <li><a href="https://github.com/orderedlist/minimal/tarball/master">Download <strong>TAR Ball</strong></a></li>
-          <li><a href="http://github.com/orderedlist/minimal">Fork On <strong>GitHub</strong></a></li>
-        </ul> -->
-      </header>
-      <section>
-        <p> <strong>Actively seeking a UX Research and Research Scientist internship for Spring/Summer/Fall 2027. 
-          I'd appreciate your reaching out if you have any opportunities or would like to connect! 😉</strong></p>
-        <h2>About Me </h2>
-
-        <!-- <p><em>View the <a href="http://github.github.com/github-flavored-markdown/sample_content.html">source of this content</a>.</em></p> -->
-
-        <p>Chengzhi ("chen-jeh") * Zhang 章程之 is an HCI researcher, originally from the picturesque city of <a href="https://en.wikipedia.org/wiki/Hangzhou"> Hangzhou </a> in China, 
-          which proudly boasts three UNESCO World Heritage sites. But, due to a random walk, she is now a PhD student at Georgia Tech advised by Professor<a href="https://sites.google.com/view/magerko/home"> Brian Magerko</a> at the
-          <a href="https://expressivemachinery.gatech.edu/">Expressive Machinery Lab</a>. Her work is supported by the <a href="https://constellations.gatech.edu/cict-collective-impact-creative-technology-program"> Creative Impact Scholarship</a> and National Science Foundation. 
-          Before PhD, she received M.S. in <a href = "https://www.architecture.cmu.edu/computational-design"> Computational Design </a> from Carnegie Mellon University 
-          , and Bachelor's in Industrial Design from Hunan University, China. 
-        <br>  
-           In her freetime, she loves to study/work at local ☕️ cafes, listen to 🎧 <span class="hover-note">podcasts<span class="hover-note-tip">one of her favorites:
-            <a href="https://www.youtube.com/@8fenban/podcasts">8fenban</a></span></span>, learn <span class="hover-note">languages<span class="hover-note-tip">now learning 📚Japanese</span></span>,
-          take 🎞️ <a href = "https://flic.kr/s/aHBqjCZDa8">film photos</a>, and play with 🐱 her (no doubt!) <a href = "https://www.instagram.com/this.is.daidai/"> fluffiest cat </a>.<br>
-          
-        </p> 
-        Her research interests are:
-        <ul>
-          <li>Designing and developing interactive experiences that enhance public understanding of AI in informal learning environments, with a focus on generative AI systems like ChatGPT.</li>
-          <li>Investigating novel embodied and tangible ways of interacting and improvising with AI.</li>
-          <li>Exploring human-AI interaction for enhanced user experience, especially for professionals like UX designers and artists. </li>
-        </ul>
-        
-        <p>
-          * If you want to best pronounce "zhi", please refer to this YouTube <a href="https://www.youtube.com/watch?v=mNvltGoR3XU&t=40s">link</a>. 
-          However, the "zhi" sound is a voiceless retroflex affricate, a sound not typically found in English.
-          </p> 
-        
-        <h2>Publications</h2>
-
-        <h3>Conference full papers</h3>
-
-        <blockquote>
-         <div class="pub"><img class="pub-thumb" src="assets/thumbnails/full_designing2.jpg" alt="Designing and Evaluating Public-facing Interactive Installations to Promote Generative AI Literacy">
-          <p> <strong>Designing and Evaluating Public-facing Interactive Installations to Promote Generative AI Literacy</strong><br>
-          <u>Chengzhi Zhang</u>, Lei Zhang, Jingyi Ma, Brian Magerko <br>
-          Accepted by ACM CHI Conference on Human Factors in Computing Systems (ACM CHI 2027)</p></div>
-        </blockquote>
-
-         <blockquote>
-         <div class="pub"><img class="pub-thumb" src="assets/thumbnails/full_jaw.jpg" alt="&quot;Jaw Dropping&quot; Sound Clouds: Exploring the Role of Awe in Ambient Computational Systems through Installation Art">
-          <p> <strong>"Jaw Dropping" Sound Clouds: Exploring the Role of Awe in Ambient Computational Systems through Installation Art</strong><br>
-          Dashiel Carrera, Jasmine Kaur, Daksh Kapoor, <u>Chengzhi Zhang</u>, Jisu Kim, Brian Magerko <br>
-          <a href="https://dl.acm.org/doi/10.1145/3803784.3807553">→DOI</a>
-          <a href="assets/full_jaw.pdf">→PDF</a>
-          ACM International Conference on Creativity and Cognition (ACM C&C 2026)</p></div>
-        </blockquote>
-
-        <blockquote>
-         <div class="pub"><img class="pub-thumb" src="assets/thumbnails/full_designing.png" alt="Designing and Evaluating Museum Exhibit Prototypes to Foster Middle Schoolers’ AI Literacy through Creativity and Embodiment">
-          <p> <strong>Designing and Evaluating Museum Exhibit Prototypes to Foster Middle Schoolers’ AI Literacy through 
-          Creativity and Embodiment</strong><br> 
-          Hasti Darabipourshiraz, Sophie Rollins, Milka Trajkova, <u>Chengzhi Zhang</u>, Yasmine Belghith, Tom McKlin, Jessica Roberts, 
-          Brian Magerko, Duri Long <br> 
-           <a href="https://dl.acm.org/doi/10.1145/3731459.3773305">→DOI</a>
-          <a href="assets/full_designing.pdf">→PDF</a>
-          ACM International Conference on Tangible, Embedded and Embodied Interaction (ACM TEI 2026)</p></div>
-        </blockquote>
-
-        <h3>Arxiv Pre-prints</h3>
-
-        <blockquote>
-        <div class="pub"><img class="pub-thumb pub-thumb-fit" src="assets/thumbnails/arxiv_exploring.png" alt="Exploring the Affordances of Generative Image AI for Supporting Early-stage Architect-client Communication">
-          <p> <strong>Exploring the Affordances of Generative Image AI for Supporting Early-stage Architect-client Communication</strong><br>
-          <u>Chengzhi Zhang</u> and Weijie Wang <br>
-         <a href="https://arxiv.org/abs/2609.34118">→Arxiv</a>
-          arXiv preprint arXiv:2609.34118 </p></div>
-        <div class="pub"><img class="pub-thumb pub-thumb-fit" src="assets/thumbnails/arxiv_generative.png" alt="Generative AI Literacy: A Comprehensive Framework for Literacy and Responsible Use">
-          <p> <strong>Generative AI Literacy: A Comprehensive Framework for Literacy and Responsible Use</strong><br> 
-          <u>Chengzhi Zhang</u> and Brian Magerko <br> 
-         <a href="https://arxiv.org/abs/2504.19038">→Arxiv</a>
-          arXiv preprint arXiv:2504.19038 </p></div>
-        <div class="pub"><img class="pub-thumb pub-thumb-fit" src="assets/thumbnails/arxiv_ai.png" alt="AI assistance for UX: A literature review through human-centered AI">
-          <p>
-          <strong>AI assistance for UX: A literature review through human-centered AI</strong> <br> 
-          Yuwen Lu, Yuewen Yang, Qingyi Zhao, <u>Chengzhi Zhang</u>, Toby Jia-Jun Li <br> 
-          <a href="https://arxiv.org/abs/2402.06089">→Arxiv</a>
-          arXiv preprint arXiv:2402.06089 </p></div>
-        </blockquote>
-
-        <h3>Conference short papers</h3>
-
-        <blockquote>
-          <div class="pub"><img class="pub-thumb" src="assets/thumbnails/poster_embodiment.jpg" alt="Identifying the Roles of Embodiment in AI Literacy Interventions">
-          <p> <strong>Identifying the Roles of Embodiment in AI Literacy Interventions</strong><br>
-          <u>Chengzhi Zhang</u>, Brian Magerko <br>
-          <a href="https://dl.acm.org/doi/10.1145/3806096.3844851">→DOI</a>
-          <a href="assets/poster_embodiment.pdf">→PDF</a>
-          Proceedings of the ACM AI Leadership Summit, 1-5 (ACM AI Summit 2026)</p></div>
-
-          <div class="pub"><img class="pub-thumb" src="assets/thumbnails/poster_designing.png" alt="Designing for Public Enlightenment: Enhancing Generative AI Literacy on Socio-technical Aspects in Informal Learning Spaces">
-          <p> <strong> Designing for Public Enlightenment: Enhancing Generative AI Literacy on Socio-technical 
-            Aspects in Informal Learning Spaces</strong><br>
-            <u>Chengzhi Zhang</u> <br> 
-              <a href="assets/poster_designing2.pdf">→PDF</a>
-              <a href="https://dl.acm.org/doi/full/10.1145/3731459.3779035">→DOI</a>
-          ACM International Conference on Tangible, Embedded and Embodied Interaction (ACM TEI 2026)</p></div>
-
-          <div class="pub"><img class="pub-thumb" src="assets/thumbnails/poster_sound.jpg" alt="Sound Clouds: Exploring ambient intelligence in public spaces to elicit deep human experience of awe, wonder, and beauty">
-          <p> <strong>Sound Clouds: Exploring ambient intelligence in public spaces to elicit deep human experience of 
-            awe, wonder, and beauty</strong>  <br>
-          <u>Chengzhi Zhang</u>, Dashiel Carrera, Daksh Kapoor, Jasmine Kaur, Jisu Kim, Brian Magerko<br> 
-          <a href="https://openreview.net/forum?id=rOk1B3TYbj">→DOI</a>
-          <a href="https://youtu.be/uatWN6m2P5M">→3-min Video</a>
-          NeurIPS Creative AI Track 2025</p></div>
-
-          <div class="pub"><img class="pub-thumb" src="assets/thumbnails/poster_fostering.png" alt="Fostering AI Literacy with LuminAI through Embodiment and Creativity in Informal Learning Spaces">
-          <p> <strong>Fostering AI Literacy with LuminAI through Embodiment and Creativity in Informal Learning Spaces</strong> <br>
-          <u>Chengzhi Zhang</u>, Chelsi Cocking, Milka Trajkova, Zoe Mock, Gemma Tate, Cassandra Monden, Brian Magerko <br> 
-          <a href="https://dl.acm.org/doi/abs/10.1145/3635636.3664255">→DOI</a>
-          <a href="assets/poster_fostering.pdf">→PDF</a>
-          Proceedings of the 16th Conference on Creativity & Cognition, 476-481 (ACM C&C 2024) </p></div>
-
-         <div class="pub"><img class="pub-thumb" src="assets/thumbnails/poster_generative.png" alt="Generative image AI using design sketches as input: Opportunities and challenges">
-          <p> <strong>Generative image AI using design sketches as input: Opportunities and challenges</strong> <br>
-          <u>Chengzhi Zhang</u>, Weijie Wang, Paul Pangaro, Nikolas Martelaro, Daragh Byrne <br> 
-          <a href="https://dl.acm.org/doi/abs/10.1145/3591196.3596820">→DOI</a>
-          <a href="assets/poster_generative.pdf">→PDF</a>
-          Proceedings of the 15th Conference on Creativity and Cognition, 254-261  (ACM C&C 2023) </p></div>
-
-        <div class="pub"><img class="pub-thumb" src="assets/thumbnails/poster_bridging.png" alt="Bridging the Gap between UX Practitioners’ Work Practices and AI-Enabled Design Tools">
-          <p> <strong>Bridging the Gap between UX Practitioners’ Work Practices and AI-Enabled Design Tools</strong> <br>
-          Yuwen Lu, <u>Chengzhi Zhang</u>, Iris Zhang, Toby Jia-Jun Li <br> 
-          <a href="https://dl.acm.org/doi/abs/10.1145/3491101.3519809">→DOI</a>
-          <a href="assets/poster_bridging.pdf">→PDF</a>
-          CHI Conference on Human Factors in Computing Systems Extended Abstracts, 1-7 (ACM CHI LBW 2022)</p></div>
-
-        </blockquote>
-
-        <h3>Conference workshop papers</h3>
-
-        <blockquote>
-
-        <div class="pub"><img class="pub-thumb" src="assets/thumbnails/workshop_ui.png" alt="UI Layout Generation with LLMs Guided by UI Grammar">
-          <p> <strong> UI Layout Generation with LLMs Guided by UI Grammar</strong> <br>
-          Yuwen Lu, Ziang Tong, Qinyi Zhao, <u>Chengzhi Zhang</u>, Toby Jia-Jun Li<br> 
-          <a href="https://arxiv.org/abs/2310.15455">→Arxiv</a>
-          ICML 2023 Workshop on AI and HCI </p></div>
-
-        </blockquote>
-
-        <h2>Service</h2>
-        <p> <strong> Review: </strong> ACM CHI (2024,2025,2026), ACM CHI Late Breaking Work (2023, 2024), ACM CSCW (2024), ACM DIS (2025), ACM IDC (2025), IJHCI (2026) <br>
-        <strong>Student Volunteer:</strong> ACM CHI 2024 @ Honolulu, Hawaii</p>
-    
-        <br>
-        ❀-❀-❀-❀-❀ © 2026 Chengzhi Zhang. All rights reserved. ❀-❀-❀-❀-❀
-        <br><br><br>
-        
       </section>
-      
-      <footer>
-        <p>This website is styled using <a href="https://github.com/orderedlist/minimal">minimal theme</a></p>
-      </footer>
-    </div>
-    <script src="javascripts/scale.fix.js"></script>
+
+      <!-- ============ PUBLICATIONS ============ -->
+      <section class="panel" id="publications">
+        <div class="title-flex">
+          <h1 class="page-title">Publications</h1>
+          <div class="filters mono" role="group" aria-label="Filter publications">
+            <button class="filter is-active" data-filter="all">All</button>
+            <button class="filter" data-filter="full">Full papers</button>
+            <button class="filter" data-filter="preprint">Pre-prints</button>
+            <button class="filter" data-filter="short">Short papers</button>
+            <button class="filter" data-filter="workshop">Workshop</button>
+          </div>
+        </div>
+
+        <div class="table-head mono">
+          <span>Year</span><span>Publication</span><span></span>
+        </div>
+
+        <div class="pub-group" data-type="full">
+          <h2 class="group-label mono">Conference full papers</h2>
+
+          <article class="pub">
+            <span class="pub-year mono">2027</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Designing and Evaluating Public-facing Interactive Installations to Promote Generative AI Literacy</h3>
+              <p class="pub-authors"><u>Chengzhi Zhang</u>, Lei Zhang, Jingyi Ma, Brian Magerko</p>
+              <p class="pub-venue">Accepted by ACM CHI Conference on Human Factors in Computing Systems (ACM CHI 2027)</p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/full_designing2.jpg" alt="Designing and Evaluating Public-facing Interactive Installations to Promote Generative AI Literacy">
+          </article>
+
+          <article class="pub">
+            <span class="pub-year mono">2026</span>
+            <div class="pub-body">
+              <h3 class="pub-title">"Jaw Dropping" Sound Clouds: Exploring the Role of Awe in Ambient Computational Systems through Installation Art</h3>
+              <p class="pub-authors">Dashiel Carrera, Jasmine Kaur, Daksh Kapoor, <u>Chengzhi Zhang</u>, Jisu Kim, Brian Magerko</p>
+              <p class="pub-venue">ACM International Conference on Creativity and Cognition (ACM C&amp;C 2026)</p>
+              <p class="pub-links mono"><a href="https://dl.acm.org/doi/10.1145/3803784.3807553">DOI ↗</a><a href="assets/full_jaw.pdf">PDF ↗</a></p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/full_jaw.jpg" alt="&quot;Jaw Dropping&quot; Sound Clouds: Exploring the Role of Awe in Ambient Computational Systems through Installation Art">
+          </article>
+
+          <article class="pub">
+            <span class="pub-year mono">2026</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Designing and Evaluating Museum Exhibit Prototypes to Foster Middle Schoolers’ AI Literacy through Creativity and Embodiment</h3>
+              <p class="pub-authors">Hasti Darabipourshiraz, Sophie Rollins, Milka Trajkova, <u>Chengzhi Zhang</u>, Yasmine Belghith, Tom McKlin, Jessica Roberts, Brian Magerko, Duri Long</p>
+              <p class="pub-venue">ACM International Conference on Tangible, Embedded and Embodied Interaction (ACM TEI 2026)</p>
+              <p class="pub-links mono"><a href="https://dl.acm.org/doi/10.1145/3731459.3773305">DOI ↗</a><a href="assets/full_designing.pdf">PDF ↗</a></p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/full_designing.png" alt="Designing and Evaluating Museum Exhibit Prototypes to Foster Middle Schoolers’ AI Literacy through Creativity and Embodiment">
+          </article>
+        </div>
+
+        <div class="pub-group" data-type="preprint">
+          <h2 class="group-label mono">arXiv pre-prints</h2>
+
+          <article class="pub">
+            <span class="pub-year mono">2026</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Exploring the Affordances of Generative Image AI for Supporting Early-stage Architect-client Communication</h3>
+              <p class="pub-authors"><u>Chengzhi Zhang</u> and Weijie Wang</p>
+              <p class="pub-venue">arXiv preprint arXiv:2609.34118</p>
+              <p class="pub-links mono"><a href="https://arxiv.org/abs/2609.34118">arXiv ↗</a></p>
+            </div>
+            <img class="pub-thumb pub-thumb-fit" src="assets/thumbnails/arxiv_exploring.png" alt="Exploring the Affordances of Generative Image AI for Supporting Early-stage Architect-client Communication">
+          </article>
+
+          <article class="pub">
+            <span class="pub-year mono">2025</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Generative AI Literacy: A Comprehensive Framework for Literacy and Responsible Use</h3>
+              <p class="pub-authors"><u>Chengzhi Zhang</u> and Brian Magerko</p>
+              <p class="pub-venue">arXiv preprint arXiv:2504.19038</p>
+              <p class="pub-links mono"><a href="https://arxiv.org/abs/2504.19038">arXiv ↗</a></p>
+            </div>
+            <img class="pub-thumb pub-thumb-fit" src="assets/thumbnails/arxiv_generative.png" alt="Generative AI Literacy: A Comprehensive Framework for Literacy and Responsible Use">
+          </article>
+
+          <article class="pub">
+            <span class="pub-year mono">2024</span>
+            <div class="pub-body">
+              <h3 class="pub-title">AI assistance for UX: A literature review through human-centered AI</h3>
+              <p class="pub-authors">Yuwen Lu, Yuewen Yang, Qingyi Zhao, <u>Chengzhi Zhang</u>, Toby Jia-Jun Li</p>
+              <p class="pub-venue">arXiv preprint arXiv:2402.06089</p>
+              <p class="pub-links mono"><a href="https://arxiv.org/abs/2402.06089">arXiv ↗</a></p>
+            </div>
+            <img class="pub-thumb pub-thumb-fit" src="assets/thumbnails/arxiv_ai.png" alt="AI assistance for UX: A literature review through human-centered AI">
+          </article>
+        </div>
+
+        <div class="pub-group" data-type="short">
+          <h2 class="group-label mono">Conference short papers</h2>
+
+          <article class="pub">
+            <span class="pub-year mono">2026</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Identifying the Roles of Embodiment in AI Literacy Interventions</h3>
+              <p class="pub-authors"><u>Chengzhi Zhang</u>, Brian Magerko</p>
+              <p class="pub-venue">Proceedings of the ACM AI Leadership Summit, 1-5 (ACM AI Summit 2026)</p>
+              <p class="pub-links mono"><a href="https://dl.acm.org/doi/10.1145/3806096.3844851">DOI ↗</a><a href="assets/poster_embodiment.pdf">PDF ↗</a></p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/poster_embodiment.jpg" alt="Identifying the Roles of Embodiment in AI Literacy Interventions">
+          </article>
+
+          <article class="pub">
+            <span class="pub-year mono">2026</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Designing for Public Enlightenment: Enhancing Generative AI Literacy on Socio-technical Aspects in Informal Learning Spaces</h3>
+              <p class="pub-authors"><u>Chengzhi Zhang</u></p>
+              <p class="pub-venue">ACM International Conference on Tangible, Embedded and Embodied Interaction (ACM TEI 2026)</p>
+              <p class="pub-links mono"><a href="https://dl.acm.org/doi/full/10.1145/3731459.3779035">DOI ↗</a><a href="assets/poster_designing2.pdf">PDF ↗</a></p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/poster_designing.png" alt="Designing for Public Enlightenment: Enhancing Generative AI Literacy on Socio-technical Aspects in Informal Learning Spaces">
+          </article>
+
+          <article class="pub">
+            <span class="pub-year mono">2025</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Sound Clouds: Exploring ambient intelligence in public spaces to elicit deep human experience of awe, wonder, and beauty</h3>
+              <p class="pub-authors"><u>Chengzhi Zhang</u>, Dashiel Carrera, Daksh Kapoor, Jasmine Kaur, Jisu Kim, Brian Magerko</p>
+              <p class="pub-venue">NeurIPS Creative AI Track 2025</p>
+              <p class="pub-links mono"><a href="https://openreview.net/forum?id=rOk1B3TYbj">DOI ↗</a><a href="https://youtu.be/uatWN6m2P5M">3-min Video ↗</a></p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/poster_sound.jpg" alt="Sound Clouds: Exploring ambient intelligence in public spaces to elicit deep human experience of awe, wonder, and beauty">
+          </article>
+
+          <article class="pub">
+            <span class="pub-year mono">2024</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Fostering AI Literacy with LuminAI through Embodiment and Creativity in Informal Learning Spaces</h3>
+              <p class="pub-authors"><u>Chengzhi Zhang</u>, Chelsi Cocking, Milka Trajkova, Zoe Mock, Gemma Tate, Cassandra Monden, Brian Magerko</p>
+              <p class="pub-venue">Proceedings of the 16th Conference on Creativity &amp; Cognition, 476-481 (ACM C&amp;C 2024)</p>
+              <p class="pub-links mono"><a href="https://dl.acm.org/doi/abs/10.1145/3635636.3664255">DOI ↗</a><a href="assets/poster_fostering.pdf">PDF ↗</a></p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/poster_fostering.png" alt="Fostering AI Literacy with LuminAI through Embodiment and Creativity in Informal Learning Spaces">
+          </article>
+
+          <article class="pub">
+            <span class="pub-year mono">2023</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Generative image AI using design sketches as input: Opportunities and challenges</h3>
+              <p class="pub-authors"><u>Chengzhi Zhang</u>, Weijie Wang, Paul Pangaro, Nikolas Martelaro, Daragh Byrne</p>
+              <p class="pub-venue">Proceedings of the 15th Conference on Creativity and Cognition, 254-261 (ACM C&amp;C 2023)</p>
+              <p class="pub-links mono"><a href="https://dl.acm.org/doi/abs/10.1145/3591196.3596820">DOI ↗</a><a href="assets/poster_generative.pdf">PDF ↗</a></p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/poster_generative.png" alt="Generative image AI using design sketches as input: Opportunities and challenges">
+          </article>
+
+          <article class="pub">
+            <span class="pub-year mono">2022</span>
+            <div class="pub-body">
+              <h3 class="pub-title">Bridging the Gap between UX Practitioners’ Work Practices and AI-Enabled Design Tools</h3>
+              <p class="pub-authors">Yuwen Lu, <u>Chengzhi Zhang</u>, Iris Zhang, Toby Jia-Jun Li</p>
+              <p class="pub-venue">CHI Conference on Human Factors in Computing Systems Extended Abstracts, 1-7 (ACM CHI LBW 2022)</p>
+              <p class="pub-links mono"><a href="https://dl.acm.org/doi/abs/10.1145/3491101.3519809">DOI ↗</a><a href="assets/poster_bridging.pdf">PDF ↗</a></p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/poster_bridging.png" alt="Bridging the Gap between UX Practitioners’ Work Practices and AI-Enabled Design Tools">
+          </article>
+        </div>
+
+        <div class="pub-group" data-type="workshop">
+          <h2 class="group-label mono">Conference workshop papers</h2>
+
+          <article class="pub">
+            <span class="pub-year mono">2023</span>
+            <div class="pub-body">
+              <h3 class="pub-title">UI Layout Generation with LLMs Guided by UI Grammar</h3>
+              <p class="pub-authors">Yuwen Lu, Ziang Tong, Qinyi Zhao, <u>Chengzhi Zhang</u>, Toby Jia-Jun Li</p>
+              <p class="pub-venue">ICML 2023 Workshop on AI and HCI</p>
+              <p class="pub-links mono"><a href="https://arxiv.org/abs/2310.15455">arXiv ↗</a></p>
+            </div>
+            <img class="pub-thumb" src="assets/thumbnails/workshop_ui.png" alt="UI Layout Generation with LLMs Guided by UI Grammar">
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ SERVICE ============ -->
+      <section class="panel" id="service">
+        <h1 class="page-title">Service</h1>
+
+        <div class="table-head mono table-head-2">
+          <span>Role</span><span>Venues</span>
+        </div>
+        <div class="service-row">
+          <span class="mono">Reviewer</span>
+          <p>ACM CHI (2024, 2025, 2026), ACM CHI Late Breaking Work (2023, 2024), ACM CSCW (2024), ACM DIS (2025), ACM IDC (2025), IJHCI (2026)</p>
+        </div>
+        <div class="service-row">
+          <span class="mono">Student Volunteer</span>
+          <p>ACM CHI 2024 @ Honolulu, Hawaii</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer mono">
+      <span>❀-❀-❀-❀-❀ © 2026 Chengzhi Zhang. All rights reserved. ❀-❀-❀-❀-❀</span>
+    </footer>
+
+    <script>
+      // Top tabs: show one panel at a time, driven by the URL hash
+      (function () {
+        var panels = document.querySelectorAll('.panel');
+        var tabs = document.querySelectorAll('.tab');
+        document.body.classList.add('js');
+
+        function show() {
+          var id = (location.hash || '#about').slice(1);
+          if (!document.getElementById(id) || !document.getElementById(id).classList.contains('panel')) id = 'about';
+          panels.forEach(function (p) { p.classList.toggle('is-active', p.id === id); });
+          tabs.forEach(function (t) { t.classList.toggle('is-active', t.getAttribute('href') === '#' + id); });
+          window.scrollTo(0, 0);
+        }
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+        window.addEventListener('hashchange', show);
+        window.addEventListener('load', function () { window.scrollTo(0, 0); });
+        show();
+
+        // Publication filters
+        var filters = document.querySelectorAll('.filter');
+        var groups = document.querySelectorAll('.pub-group');
+        filters.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var f = btn.getAttribute('data-filter');
+            filters.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+            groups.forEach(function (g) { g.hidden = f !== 'all' && g.getAttribute('data-type') !== f; });
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
